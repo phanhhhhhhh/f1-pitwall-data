@@ -2,8 +2,8 @@
  "schemaVersion": 1,
  "kind": "latest",
  "status": "passed",
- "generatedAt": "2026-12-01T11:54:37Z",
- "auditedThrough": "2026-12-01",
+ "generatedAt": "2026-12-03T22:08:29Z",
+ "auditedThrough": "2026-12-03",
  "scope": "latest",
  "seasons": [
   2026
