@@ -1,21 +1,21 @@
 {
  "schemaVersion": 1,
  "kind": "full",
- "status": "passed",
- "generatedAt": "2026-12-16T10:13:20Z",
- "auditedThrough": "2026-12-16",
+ "status": "failed",
+ "generatedAt": "2026-12-23T03:22:17Z",
+ "auditedThrough": "2026-12-23",
  "scope": "full",
  "seasons": [
   2025,
   2026
  ],
  "comparisons": {
-  "total": 1243,
-  "ok": 1212,
+  "total": 1245,
+  "ok": 1199,
   "known": 28,
-  "warn": 1,
+  "warn": 5,
   "pending": 0,
-  "fail": 0,
+  "fail": 11,
   "skip": 2
  },
  "byCheck": [
@@ -42,11 +42,11 @@
   {
    "code": "R-STATUS",
    "label": "Finishing status",
-   "ok": 59,
+   "ok": 58,
    "known": 0,
    "warn": 0,
    "pending": 0,
-   "fail": 0,
+   "fail": 1,
    "skip": 0
   },
   {
@@ -62,11 +62,11 @@
   {
    "code": "R-GRID",
    "label": "Starting positions",
-   "ok": 59,
+   "ok": 55,
    "known": 0,
    "warn": 0,
    "pending": 0,
-   "fail": 0,
+   "fail": 5,
    "skip": 0
   },
   {
@@ -122,11 +122,11 @@
   {
    "code": "Q-GRID",
    "label": "Qualifying grid positions",
-   "ok": 47,
+   "ok": 43,
    "known": 0,
    "warn": 0,
    "pending": 0,
-   "fail": 0,
+   "fail": 5,
    "skip": 0
   },
   {
@@ -142,9 +142,9 @@
   {
    "code": "PEN-MISSING",
    "label": "Grid places lost without a penalty",
-   "ok": 39,
+   "ok": 35,
    "known": 14,
-   "warn": 0,
+   "warn": 4,
    "pending": 0,
    "fail": 0,
    "skip": 0
