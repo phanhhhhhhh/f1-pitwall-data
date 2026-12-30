@@ -2,18 +2,18 @@
  "schemaVersion": 1,
  "kind": "full",
  "status": "failed",
- "generatedAt": "2026-12-23T03:22:17Z",
- "auditedThrough": "2026-12-23",
+ "generatedAt": "2026-12-30T03:33:31Z",
+ "auditedThrough": "2026-12-30",
  "scope": "full",
  "seasons": [
   2025,
   2026
  ],
  "comparisons": {
-  "total": 1245,
-  "ok": 1199,
-  "known": 28,
-  "warn": 5,
+  "total": 1266,
+  "ok": 1220,
+  "known": 29,
+  "warn": 4,
   "pending": 0,
   "fail": 11,
   "skip": 2
@@ -113,8 +113,8 @@
    "code": "Q-TIMES",
    "label": "Qualifying times",
    "ok": 46,
-   "known": 0,
-   "warn": 1,
+   "known": 1,
+   "warn": 0,
    "pending": 0,
    "fail": 0,
    "skip": 0
@@ -268,6 +268,16 @@
    "pending": 0,
    "fail": 0,
    "skip": 0
+  },
+  {
+   "code": "TEAM-MAP",
+   "label": "Teams of Jolpica's constructors",
+   "ok": 21,
+   "known": 0,
+   "warn": 0,
+   "pending": 0,
+   "fail": 0,
+   "skip": 0
   }
  ],
  "knownDifferences": [
@@ -292,38 +302,17 @@
    "matched": 2
   },
   {
-   "id": "q-times-missing-2025",
+   "id": "q-times-none-2025-r6-miami",
    "check": "Q-TIMES",
-   "verdict": "WARN",
-   "title": "Missing qualifying times",
-   "reason": "The app is missing this qualifying time that Jolpica has. This is a known gap that has not been filled in yet.",
+   "verdict": "KNOWN",
+   "title": "Qualifying times missing at the source",
+   "reason": "Jolpica lists the qualifying order of the 2025 Miami Grand Prix without any Q1, Q2 or Q3 times, so neither Jolpica nor the app shows them.",
    "scope": {
     "season": 2025,
-    "race": [
-     "Australian Grand Prix",
-     "Miami Grand Prix",
-     "Emilia Romagna Grand Prix",
-     "Dutch Grand Prix",
-     "Azerbaijan Grand Prix",
-     "Singapore Grand Prix",
-     "United States Grand Prix"
-    ]
+    "round": 6,
+    "race": "Miami Grand Prix"
    },
-   "matched": 0
-  },
-  {
-   "id": "q-times-missing-2026",
-   "check": "Q-TIMES",
-   "verdict": "WARN",
-   "title": "Missing qualifying times",
-   "reason": "The app is missing this qualifying time that Jolpica has. This is a known gap that has not been filled in yet.",
-   "scope": {
-    "season": 2026,
-    "race": [
-     "Miami Grand Prix"
-    ]
-   },
-   "matched": 0
+   "matched": 1
   },
   {
    "id": "provisional-not-classified",
