@@ -2,20 +2,21 @@
  "schemaVersion": 1,
  "kind": "full",
  "status": "failed",
- "generatedAt": "2026-12-30T03:33:31Z",
- "auditedThrough": "2026-12-30",
+ "generatedAt": "2027-01-02T09:25:07Z",
+ "auditedThrough": "2027-01-02",
  "scope": "full",
  "seasons": [
   2025,
-  2026
+  2026,
+  2027
  ],
  "comparisons": {
-  "total": 1266,
+  "total": 1267,
   "ok": 1220,
-  "known": 29,
-  "warn": 4,
-  "pending": 0,
-  "fail": 11,
+  "known": 43,
+  "warn": 0,
+  "pending": 1,
+  "fail": 1,
   "skip": 2
  },
  "byCheck": [
@@ -63,10 +64,10 @@
    "code": "R-GRID",
    "label": "Starting positions",
    "ok": 55,
-   "known": 0,
+   "known": 5,
    "warn": 0,
    "pending": 0,
-   "fail": 5,
+   "fail": 0,
    "skip": 0
   },
   {
@@ -123,10 +124,10 @@
    "code": "Q-GRID",
    "label": "Qualifying grid positions",
    "ok": 43,
-   "known": 0,
+   "known": 5,
    "warn": 0,
    "pending": 0,
-   "fail": 5,
+   "fail": 0,
    "skip": 0
   },
   {
@@ -143,8 +144,8 @@
    "code": "PEN-MISSING",
    "label": "Grid places lost without a penalty",
    "ok": 35,
-   "known": 14,
-   "warn": 4,
+   "known": 18,
+   "warn": 0,
    "pending": 0,
    "fail": 0,
    "skip": 0
@@ -205,7 +206,7 @@
    "ok": 61,
    "known": 0,
    "warn": 0,
-   "pending": 0,
+   "pending": 1,
    "fail": 0,
    "skip": 0
   },
@@ -502,6 +503,188 @@
     "season": 2025,
     "round": 22,
     "driver": "Yuki Tsunoda"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2025-r1-lawson-race",
+   "check": "R-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (race)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2025,
+    "round": 1,
+    "driver": "Liam Lawson"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2025-r1-lawson-qualifying",
+   "check": "Q-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (qualifying)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2025,
+    "round": 1,
+    "driver": "Liam Lawson"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2025-r1-ocon-race",
+   "check": "R-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (race)",
+   "reason": "Jolpica numbers Liam Lawson, who started from the pit lane, behind the field, so Esteban Ocon moves up one slot there; the app keeps Ocon's slot on the FIA final starting grid.",
+   "scope": {
+    "season": 2025,
+    "round": 1,
+    "driver": "Esteban Ocon"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2025-r1-ocon-qualifying",
+   "check": "Q-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (qualifying)",
+   "reason": "Jolpica numbers Liam Lawson, who started from the pit lane, behind the field, so Esteban Ocon moves up one slot there; the app keeps Ocon's slot on the FIA final starting grid.",
+   "scope": {
+    "season": 2025,
+    "round": 1,
+    "driver": "Esteban Ocon"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2026-r6-bortoleto-race",
+   "check": "R-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (race)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2026,
+    "round": 6,
+    "driver": "Gabriel Bortoleto"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2026-r6-bortoleto-qualifying",
+   "check": "Q-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (qualifying)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2026,
+    "round": 6,
+    "driver": "Gabriel Bortoleto"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2026-r9-alonso-race",
+   "check": "R-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (race)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2026,
+    "round": 9,
+    "driver": "Fernando Alonso"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2026-r9-alonso-qualifying",
+   "check": "Q-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (qualifying)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2026,
+    "round": 9,
+    "driver": "Fernando Alonso"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2026-r21-lawson-race",
+   "check": "R-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (race)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2026,
+    "round": 21,
+    "driver": "Liam Lawson"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-grid-2026-r21-lawson-qualifying",
+   "check": "Q-GRID",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start after the final grid (qualifying)",
+   "reason": "Pit-lane start after the final starting grid was published: the app keeps the driver's slot on the FIA final starting grid; Jolpica numbers the driver behind the field.",
+   "scope": {
+    "season": 2026,
+    "round": 21,
+    "driver": "Liam Lawson"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-start-2025-r1-lawson",
+   "check": "PEN-MISSING",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start",
+   "reason": "Pit-lane start, not a grid penalty: Jolpica numbers pit-lane starters at the back of the grid, so the places lost are arithmetic.",
+   "scope": {
+    "season": 2025,
+    "round": 1,
+    "driver": "Liam Lawson"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-start-2026-r6-bortoleto",
+   "check": "PEN-MISSING",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start",
+   "reason": "Pit-lane start, not a grid penalty: Jolpica numbers pit-lane starters at the back of the grid, so the places lost are arithmetic.",
+   "scope": {
+    "season": 2026,
+    "round": 6,
+    "driver": "Gabriel Bortoleto"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-start-2026-r9-alonso",
+   "check": "PEN-MISSING",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start",
+   "reason": "Pit-lane start, not a grid penalty: Jolpica numbers pit-lane starters at the back of the grid, so the places lost are arithmetic.",
+   "scope": {
+    "season": 2026,
+    "round": 9,
+    "driver": "Fernando Alonso"
+   },
+   "matched": 1
+  },
+  {
+   "id": "pit-lane-start-2026-r21-lawson",
+   "check": "PEN-MISSING",
+   "verdict": "KNOWN",
+   "title": "Pit-lane start",
+   "reason": "Pit-lane start, not a grid penalty: Jolpica numbers pit-lane starters at the back of the grid, so the places lost are arithmetic.",
+   "scope": {
+    "season": 2026,
+    "round": 21,
+    "driver": "Liam Lawson"
    },
    "matched": 1
   }
